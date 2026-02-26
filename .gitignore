@@ -1,0 +1,2 @@
+CMD:npx ts-node src/db/migrationsrunner.ts
+node_modules
